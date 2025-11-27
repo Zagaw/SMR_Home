@@ -26,7 +26,7 @@ const App = () => {
           <div className="relative group">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl h-64 sm:h-72 lg:h-80 xl:h-96 transition-all duration-500 group-hover:scale-[1.02]">
               <img 
-                src="public/smr_hall.jpg" 
+                src="public/photo_2025-11-27_23-13-38.jpg"
                 alt="Main project showcase"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
@@ -65,9 +65,9 @@ const App = () => {
           
           <div className="relative z-10">
             <div className="flex items-center gap-3 mb-6 sm:mb-8">
-              <div className="w-3 h-3 bg-blue-500 rounded-full"></div>
+              
               <h2 className="text-xl sm:text-2xl lg:text-3xl font-bold bg-gradient-to-r from-blue-400 to-cyan-400 bg-clip-text text-transparent">
-                Project Overview
+                Why we chose Mayanchaung as SMR Reactor location
               </h2>
             </div>
             
@@ -76,19 +76,19 @@ const App = () => {
                 <div className="flex items-start gap-3 group">
                   <div className="w-2 h-2 bg-blue-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
                   <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
-                    This project aims to document and analyze the unique biodiversity found in high-altitude mountain environments.
+                    The reactor location is 82 miles away from the Hlawcar Power Station, ensuring a safe and sufficient distance from major power infrastructure.
                   </p>
                 </div>
                 <div className="flex items-start gap-3 group">
                   <div className="w-2 h-2 bg-purple-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
                   <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
-                    Using cutting-edge drone technology and satellite imaging, we've created detailed 3D models of previously uncharted territories.
+                    It is situated 5 miles from the Sittaung River, providing proximity to an important natural water source.
                   </p>
                 </div>
                 <div className="flex items-start gap-3 group">
                   <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
                   <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
-                    Our research has identified three new plant species and documented climate change impacts on glacial retreat patterns.
+                    The site is also 5 miles from the Sittaung Bridge, offering convenient access to transportation routes.
                   </p>
                 </div>
               </div>
@@ -97,13 +97,19 @@ const App = () => {
                 <div className="flex items-start gap-3 group">
                   <div className="w-2 h-2 bg-green-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
                   <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
-                    The project has contributed valuable data to international conservation efforts and sustainable tourism planning.
+                    The area has good transportation connectivity, supporting easy movement of materials and personnel.
                   </p>
                 </div>
                 <div className="flex items-start gap-3 group">
                   <div className="w-2 h-2 bg-orange-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
                   <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
-                    Future work will focus on establishing long-term monitoring stations and expanding research to adjacent mountain ranges.
+                    The reactor sits at an elevation of 10 meters above sea level, reducing risks from flooding.
+                  </p>
+                </div>
+                <div className="flex items-start gap-3 group">
+                  <div className="w-2 h-2 bg-cyan-500 rounded-full mt-2 group-hover:scale-150 transition-transform"></div>
+                  <p className="text-slate-300 text-sm sm:text-base lg:text-lg flex-1">
+                    It is located 18 miles from the Bay, ensuring additional environmental safety while maintaining coastal accessibility
                   </p>
                 </div>
               </div>
@@ -118,7 +124,7 @@ const App = () => {
           <div className="group">
             <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-2xl h-64 sm:h-72 lg:h-80 xl:h-96 transition-all duration-500 group-hover:scale-[1.02]">
               <img 
-                src="public/smr_hall.jpg" 
+                src="public/photo_2025-11-27_23-13-26.jpg" 
                 alt="Research documentation"
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
               />
